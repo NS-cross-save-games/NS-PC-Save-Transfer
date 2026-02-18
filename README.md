@@ -15,12 +15,11 @@ Users upload a zip archive, the browser performs extraction/transformation local
 
 ## Run and Deploy
 
-Project source is in the `frontend/` directory.
+This is a flat frontend project. Source files are in the repository root.
 
 ### 1. Local development
 
 ```bash
-cd frontend
 npm install
 npm run dev
 ```
@@ -28,7 +27,6 @@ npm run dev
 ### 2. Local production preview
 
 ```bash
-cd frontend
 npm run build
 npm run preview
 ```
@@ -36,7 +34,6 @@ npm run preview
 ### 3. Deploy locally on port 8080 (for review)
 
 ```bash
-cd frontend
 npm run deploy:8080
 ```
 
@@ -45,12 +42,11 @@ npm run deploy:8080
 - Framework preset: `Vite`
 - Build command: `npm run build`
 - Build output directory: `dist`
-- Root directory: `frontend`
+- Root directory: `/`
 
 CLI option:
 
 ```bash
-cd frontend
 npm run build
 npx wrangler pages deploy dist --project-name <your-project-name>
 ```
@@ -59,7 +55,7 @@ npx wrangler pages deploy dist --project-name <your-project-name>
 
 ### 1. Add a plugin file
 
-Create a new file in `frontend/src/plugins/`, for example `myGame.ts`, and implement `GamePlugin`:
+Create a new file in `src/plugins/`, for example `myGame.ts`, and implement `GamePlugin`:
 
 ```ts
 import type { GamePlugin } from "./types";
@@ -82,11 +78,11 @@ export const myGamePlugin: GamePlugin = {
 
 ### 2. Register the plugin
 
-Import and add your plugin in `frontend/src/plugins/index.ts` to `PLUGINS`.
+Import and add your plugin in `src/plugins/index.ts` to `PLUGINS`.
 
 ### 3. Add game metadata
 
-Add a new entry in `frontend/src/data/games.ts`:
+Add a new entry in `src/data/games.ts`:
 
 - `id` (must match plugin `id`)
 - `name` and `nameZh`
@@ -97,7 +93,6 @@ Add a new entry in `frontend/src/data/games.ts`:
 ### 4. Validate
 
 ```bash
-cd frontend
 npm run lint
 npm run build
 npm run test:e2e
