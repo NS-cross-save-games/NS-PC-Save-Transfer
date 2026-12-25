@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Persona 3 Reload">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#12142a"/>
+      <stop offset="0.55" stop-color="#2b1530"/>
+      <stop offset="1" stop-color="#0b0d1c"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.72" cy="0.32" r="0.55">
+      <stop offset="0" stop-color="#3ad8e8" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#3ad8e8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#bg)"/>
+  <rect width="640" height="360" fill="url(#glow)"/>
+  <g fill="none" stroke="#5ae4f0" stroke-opacity="0.35" stroke-width="1.5">
+    <circle cx="462" cy="118" r="88"/>
+    <circle cx="462" cy="118" r="64"/>
+    <path d="M462 16v204M360 118h204M390 46l144 144M534 46L390 190"/>
+  </g>
+  <g fill="#e8f7ff" font-family="system-ui, -apple-system, sans-serif">
+    <text x="48" y="168" font-size="56" font-weight="700" letter-spacing="4">P3R</text>
+    <text x="48" y="214" font-size="22" font-weight="600" letter-spacing="2">PERSONA 3 RELOAD</text>
+    <text x="48" y="250" font-size="14" fill="#9fe9f2" letter-spacing="1">PC → SWITCH SAVE CONVERTER</text>
+  </g>
+  <rect x="0" y="322" width="640" height="38" fill="#0b0d1c" fill-opacity="0.75"/>
+  <text x="48" y="346" font-size="12" fill="#8ea3c4" font-family="system-ui, sans-serif">Steam App ID 2161700 · sparse UInt32Property ↔ dense ArrayProperty</text>
+</svg>
