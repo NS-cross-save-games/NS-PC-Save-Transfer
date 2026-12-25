@@ -55,6 +55,27 @@ export const GAMES: GameMeta[] = [
     ],
   },
   {
+    id: "persona-3-reload",
+    appId: 2161700,
+    name: "Persona 3 Reload",
+    nameZh: "女神异闻录 3 Reload",
+    aliasesZh: ["P3R", "女神异闻录3 Reload"],
+    subtitle: "PC decrypted GVAS -> Switch dense ArrayProperty",
+    image: "/assets/games/persona-3-reload.svg",
+    supports: ["pc_to_switch"],
+    pcDirExample: "PC Steam SaveDataXXX.sav -> decrypt to GVAS first (see README)",
+    pcToSwitchInputZip: [
+      "template/SaveData001        # Switch JKSV backup (readable GVAS template)",
+      "template/.nx_save_meta.bin  # optional 86B JKSV meta",
+      "pc/SaveData001..015         # decrypted PC GVAS saves",
+      "nodlc/SaveData001           # optional NO-DLC allowlist for DLC conflict filtering",
+    ],
+    pcToSwitchOutputZip: [
+      "SaveData001..015            # Switch dense ArrayProperty layout",
+      ".nx_save_meta.bin           # copied from template when present",
+    ],
+  },
+  {
     id: "the-witcher-3",
     appId: 292030,
     name: "The Witcher 3",
